@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>Abhiraj Singh</title>
+    <meta
+      name="description"
+      content="Abhiraj Singh — Systems programming in C++, competitive algorithms, and minimal software."
+    />
+    <meta name="author" content="Abhiraj Singh" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://theabhiraj.in/" />
+
+    <!-- Browser Tab Icon (dynamically clipped to circle below) -->
+    <link id="favicon" rel="icon" type="image/png" href="/crest-green.png" />
+    <link rel="apple-touch-icon" href="/crest-green.png" />
+
+    <!-- Open Graph (Google, WhatsApp, Discord, LinkedIn previews) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://theabhiraj.in/" />
+    <meta property="og:title" content="Abhiraj Singh" />
+    <meta
+      property="og:description"
+      content="Systems programming in C++, competitive algorithms, and minimal software."
+    />
+    <meta property="og:image" content="https://theabhiraj.in/crest-green.png" />
+
+    <!-- X / Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:creator" content="@YOUR_X_HANDLE" />
+    <meta name="twitter:title" content="Abhiraj Singh" />
+    <meta
+      name="twitter:description"
+      content="Systems programming in C++, competitive algorithms, and minimal software."
+    />
+    <meta name="twitter:image" content="https://theabhiraj.in/crest-green.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google Knowledge Graph / Social Identity Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abhiraj Singh",
+        "url": "https://theabhiraj.in/",
+        "image": "https://theabhiraj.in/crest-green.png",
+        "description": "Systems programming in C++, competitive algorithms, and minimal software.",
+        "sameAs": [
+          "https://github.com/abhirajhimself",
+          "https://codeforces.com/profile/abhirajhimself",
+          "https://atcoder.jp/users/abhirajhimself",
+          "https://x.com/abhirajhimself",
+          "https://instagram.com/abhirajhimself"
+        ]
+      }
+    </script>
+
+    <!-- Clips /crest-green.png into a crisp circular favicon for the browser tab -->
+    <script>
+      (function () {
+        const img = new Image();
+        img.src = "/crest-green.png";
+        img.onload = () => {
+          const size = 128;
+          const canvas = document.createElement("canvas");
+          canvas.width = size;
+          canvas.height = size;
+          const ctx = canvas.getContext("2d");
+
+          ctx.beginPath();
+          ctx.arc(size / 2, size / 2, size / 2, 0, Math.PI * 2);
+          ctx.closePath();
+          ctx.clip();
+          ctx.drawImage(img, 0, 0, size, size);
+
+          const link = document.getElementById("favicon");
+          if (link) link.href = canvas.toDataURL("image/png");
+        };
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
