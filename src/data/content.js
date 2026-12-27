@@ -20,7 +20,7 @@ export const profile = {
   links: [
     { label: "GitHub", url: "https://github.com/abhirajhimself" },
     { label: "Codeforces", url: "https://codeforces.com/profile/abhirajhimself" },
-    { label: "AtCoder", url: "https://atcoder.jp/users/abhirajhimself" },
+    { label: "Email", url: "mailto:hello@theabhiraj.in" },
     { label: "X", url: "https://x.com/abhirajhimself" },
     { label: "Instagram", url: "https://instagram.com/abhirajhimself" },
   ],
